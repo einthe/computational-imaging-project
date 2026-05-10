@@ -1,1 +1,7 @@
-# Project dependencies go here.
+pillow
+tqdm
+opencv-python
+numpy
+torch
+torchvision
+scikit-image
