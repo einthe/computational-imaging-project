@@ -25,3 +25,6 @@ results/*
 .vscode/
 .idea/
 .DS_Store
+
+external/
+checkpoints/diffusion/

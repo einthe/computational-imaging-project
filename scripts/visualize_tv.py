@@ -7,7 +7,7 @@ from PIL import Image
 CLEAN_DIR = Path("data/processed/test")
 DEGRADED_DIR = Path("data/degraded/test/noise_001")
 TV_DIR = Path("results/images/tv")
-OUT_DIR = Path("results/plots")
+OUT_DIR = Path("results/plots/tv")
 
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
