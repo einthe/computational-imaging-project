@@ -17,8 +17,9 @@ elif torch.backends.mps.is_available():
 else:
     DEVICE = "cpu"
 
+RUN_NAME = "nafnet_epochs_06"
 BATCH_SIZE = 2
-EPOCHS = 3
+EPOCHS = 6
 LR = 1e-4
 
 CHECKPOINT_DIR = Path("checkpoints/models")
@@ -109,7 +110,7 @@ def main():
 
         if val_psnr > best_psnr:
             best_psnr = val_psnr
-            torch.save(model.state_dict(), CHECKPOINT_DIR / "best_nafnet.pth")
+            torch.save(model.state_dict(), CHECKPOINT_DIR / f"{RUN_NAME}.pth")
             print("Saved best model.")
 
     print("Training finished.")
